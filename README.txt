@@ -1,0 +1,1 @@
+Coloca aquí tus imágenes (PNG/JPG/SVG), fuentes y el favicon.ico.
